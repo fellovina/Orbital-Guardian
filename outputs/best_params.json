@@ -1,0 +1,17 @@
+{
+  "component": "CLF_cb",
+  "objective": "OOF max F2-Critical (past_risk_OFF, event_w)",
+  "best_trial": 10,
+  "best_value": 0.7424,
+  "n_trials": 24,
+  "note": "study stopped early after 24 trials (time limit); params recovered from the run log",
+  "params": {
+    "iterations": 800,
+    "depth": 4,
+    "learning_rate": 0.050094407387778116,
+    "l2_leaf_reg": 9.526701757528913,
+    "random_strength": 1.044155805323986,
+    "bagging_temperature": 0.06048191650132914,
+    "class_weight_power": 0.16864486107621962
+  }
+}
